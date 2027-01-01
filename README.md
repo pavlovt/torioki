@@ -2,6 +2,8 @@
 
 # torioki
 
+> **torioki is deprecated.** It is now [getby](https://github.com/pavlovt/getby), published on npm as [`getby.js`](https://www.npmjs.com/package/getby.js). See [From torioki](https://pavlovt.github.io/projects/getby/docs/coming-from/) for what to rename. No more changes are made here.
+
 An HTTP client built on `fetch`, for the browser and the server, with a cache inside it.
 "Torioki" (取り置き) is Japanese for something taken off the shelf and held for you.
 
